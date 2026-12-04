@@ -211,6 +211,10 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Local experiments and bootstrap tooling
+/runs/
+/.venv-uv/
+
 # PyPI configuration file
 .pypirc
 
